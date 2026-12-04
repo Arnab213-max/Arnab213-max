@@ -1,101 +1,93 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101014,50:292522,100:8B7355&height=210&section=header&text=ARNAB%20MAHARJAN&fontSize=48&fontColor=F4EBDD&fontAlignY=36&desc=DESIGNER%20%E2%80%A2%20DEVELOPER%20%E2%80%A2%20CREATOR&descSize=15&descColor=D8C7AA&descAlignY=57" width="100%"/>
+<img src="./assets/arnab-pixel.png" width="100%" alt="Arnab Maharjan - Pixel Art Portfolio"/>
 
 <br/>
 
-<img src="https://github.com/Arnab213-max.png?size=400" width="180" height="180" alt="Arnab Maharjan"/>
+<a href="https://github.com/Arnab213-max"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=E8D8B5"/></a>
+<a href="https://www.instagram.com/kiyoshi_akito/"><img src="https://img.shields.io/badge/Instagram-171717?style=for-the-badge&logo=instagram&logoColor=E8D8B5"/></a>
+<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/"><img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=E8D8B5"/></a>
+<a href="https://www.youtube.com/@Baucha_Scrims"><img src="https://img.shields.io/badge/YouTube-171717?style=for-the-badge&logo=youtube&logoColor=E8D8B5"/></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=C5A77D&center=true&vCenter=true&width=600&lines=Designing+Digital+Experiences;Building+Creative+Web+Interfaces;Creating+Stories+Through+Content;Documenting+Life+As+It+Happens;Always+Exploring.+Always+Evolving."/>
-
-<br/><br/>
-
-<a href="https://github.com/Arnab213-max"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=E8D8B5"/></a>
-<a href="https://www.instagram.com/kiyoshi_akito/"><img src="https://img.shields.io/badge/INSTAGRAM-171717?style=for-the-badge&logo=instagram&logoColor=E8D8B5"/></a>
-<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/"><img src="https://img.shields.io/badge/LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=E8D8B5"/></a>
-<a href="https://www.youtube.com/@Baucha_Scrims"><img src="https://img.shields.io/badge/YOUTUBE-171717?style=for-the-badge&logo=youtube&logoColor=E8D8B5"/></a>
-
-<br/><br/>
-
-*“A little different. Always evolving.”*
+*"Design with purpose. Develop with passion. Create without limits."*
 
 </div>
 
 ---
 
-## 01 / WHO AM I?
+## 01 / ABOUT ME
 
-Hey, I'm **Arnab Maharjan** 👋
+Hey, I'm **Arnab Maharjan**.
 
-A BCA student, creative thinker and digital creator exploring the intersection of technology, design and storytelling.
+A BCA student, UI/UX enthusiast, frontend developer and content creator passionate about technology, creativity and storytelling.
+
+I enjoy building digital experiences, exploring new ideas and documenting my journey along the way.
 
 - 🎓 BCA Student — DAV College, Nepal
-- 🎨 UI/UX Designer
-- 💻 Frontend Developer
-- 🎥 Content Creator & Storyteller
+- 🎨 UI/UX Design
+- 💻 Frontend Development
+- 🎬 Content Creation & Storytelling
 - 🌍 Travel & Exploration
-- 💪 Fitness Enthusiast
-- 🎮 Gaming & Digital Entertainment
+- 💪 Fitness & Gaming
 
 ---
 
-## 02 / WHAT I CREATE
+## 02 / CREATIVE IDENTITY
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h3 align="center">🎨 DESIGN</h3>
+<div align="center">
 
-- User Interface Design
-- User Experience
-- Wireframing
+### DESIGN
+
+🎨
+
+</div>
+
+- UI/UX
+- Visual Design
+- Wireframes
 - Prototyping
 - Design Systems
-- Visual Storytelling
-- Creative Concepts
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h3 align="center">💻 DEVELOPMENT</h3>
+<div align="center">
+
+### DEVELOP
+
+💻
+
+</div>
 
 - HTML & CSS
 - JavaScript
 - React
 - Bootstrap
 - PHP
-- Responsive Websites
-- Interactive Interfaces
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h3 align="center">🎬 CONTENT CREATION</h3>
+<div align="center">
 
-- Lifestyle & Personal Vlogs
-- Real-Life Experiences
+### CREATE
+
+🎬
+
+</div>
+
+- Lifestyle Vlogs
 - Video Editing
 - Storytelling
-- Creative Documentation
-- YouTube Content
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🌍 LIFESTYLE</h3>
-
-- Fitness & Gym
-- Gaming
-- Travel & Exploration
 - Photography
-- Personal Growth
-- New Experiences
+- Documentation
 
 </td>
 </tr>
@@ -103,80 +95,88 @@ A BCA student, creative thinker and digital creator exploring the intersection o
 
 ---
 
-## 03 / MY CREATIVE TOOLKIT
+## 03 / TECH STACK
 
 <div align="center">
 
-### DEVELOPMENT
+**DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,php,python,c,mysql,mongodb,git,github&theme=dark"/>
 
 <br/><br/>
 
-### DESIGN & CREATIVE
+**DESIGN & CREATIVE**
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,notion&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/VIDEO_EDITING-171717?style=for-the-badge&logo=adobe-premiere-pro&logoColor=C5A77D"/>
-<img src="https://img.shields.io/badge/CONTENT_CREATION-171717?style=for-the-badge&logo=youtube&logoColor=C5A77D"/>
 
 </div>
 
 ---
 
-## 04 / BEHIND THE CAMERA
+## 04 / BEYOND THE SCREEN
 
 <div align="center">
-
-### NOT JUST CREATING CONTENT. DOCUMENTING LIFE.
-
-Capturing everyday moments, sharing personal experiences and turning ordinary days into stories worth remembering.
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-### 01
+**FITNESS**
 
-🎥
+💪
 
-**LIFESTYLE**
-
-Everyday life & experiences
+Discipline & Growth
 
 </td>
 <td align="center" width="33%">
 
-### 02
+**GAMING**
 
-💻
+🎮
 
-**CREATIVE JOURNEY**
-
-Design, technology & learning
+Competition & Strategy
 
 </td>
 <td align="center" width="33%">
-
-### 03
-
-🌍
 
 **EXPLORATION**
 
-Travel, gaming & adventures
+🌍
+
+Travel & Experiences
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+**CONTENT**
+
+🎥
+
+Stories & Memories
+
+</td>
+<td align="center" width="33%">
+
+**PHOTOGRAPHY**
+
+📸
+
+Moments & Perspectives
+
+</td>
+<td align="center" width="33%">
+
+**CREATIVITY**
+
+✨
+
+Ideas & Experiments
 
 </td>
 </tr>
 </table>
-
-<br/>
-
-<a href="https://www.youtube.com/@Baucha_Scrims">
-<img src="https://img.shields.io/badge/EXPLORE_MY_YOUTUBE-171717?style=for-the-badge&logo=youtube&logoColor=C5A77D"/>
-</a>
 
 </div>
 
@@ -195,50 +195,12 @@ Travel, gaming & adventures
 
 ---
 
-## 06 / MY PHILOSOPHY
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### CREATE
-
-Turn imagination into something real.
-
-</td>
-<td align="center" width="33%">
-
-### EXPLORE
-
-Stay curious. Experience more.
-
-</td>
-<td align="center" width="33%">
-
-### EVOLVE
-
-Learn, improve and keep growing.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-*Life is the project. Creativity is the process.*
-
-</div>
-
----
-
-## 07 / LET'S CONNECT
+## 06 / LET'S CONNECT
 
 <div align="center">
 
 <a href="mailto:Arnabmaharjan1@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL_ME-Contact_Arnab-C5A77D?style=for-the-badge&logo=gmail&logoColor=171717"/>
+<img src="https://img.shields.io/badge/EMAIL%20ME-GET%20IN%20TOUCH-C5A77D?style=for-the-badge&logo=gmail&logoColor=171717"/>
 </a>
 
 <br/><br/>
@@ -250,10 +212,10 @@ Learn, improve and keep growing.
 
 <br/><br/>
 
-**LESS LABELS. MORE EXPERIENCES.**
+**CREATE · EXPLORE · EVOLVE**
 
-*Designed with creativity. Built with curiosity. Documented with passion.*
+*Less labels. More experiences.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7355,50:292522,100:101014&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7355,50:292522,100:101014&height=110&section=footer" width="100%"/>
 
 </div>
