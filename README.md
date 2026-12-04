@@ -181,7 +181,7 @@ Travel, gaming & adventures
 
 ---
 
-## 05 / GITHUB OVERVIEW
+## GITHUB OVERVIEW
 
 <div align="center">
 
