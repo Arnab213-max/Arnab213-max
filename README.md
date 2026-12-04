@@ -1,74 +1,101 @@
 
 <div align="center">
 
-<img src="./assets/arnab-pixel.png" width="100%" alt="Arnab Maharjan Pixel Art Portfolio"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101014,50:292522,100:8B7355&height=210&section=header&text=ARNAB%20MAHARJAN&fontSize=48&fontColor=F4EBDD&fontAlignY=36&desc=DESIGNER%20%E2%80%A2%20DEVELOPER%20%E2%80%A2%20CREATOR&descSize=15&descColor=D8C7AA&descAlignY=57" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/Arnab213-max"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=E8D8B5"/></a>
-<a href="https://www.instagram.com/kiyoshi_akito/"><img src="https://img.shields.io/badge/Instagram-171717?style=for-the-badge&logo=instagram&logoColor=E8D8B5"/></a>
-<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/"><img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=E8D8B5"/></a>
-<a href="https://www.youtube.com/@Baucha_Scrims"><img src="https://img.shields.io/badge/YouTube-171717?style=for-the-badge&logo=youtube&logoColor=E8D8B5"/></a>
+<img src="https://github.com/Arnab213-max.png?size=400" width="180" height="180" alt="Arnab Maharjan"/>
 
 <br/><br/>
 
-*Design with purpose. Develop with passion. Create without limits.*
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=C5A77D&center=true&vCenter=true&width=600&lines=Designing+Digital+Experiences;Building+Creative+Web+Interfaces;Creating+Stories+Through+Content;Documenting+Life+As+It+Happens;Always+Exploring.+Always+Evolving."/>
+
+<br/><br/>
+
+<a href="https://github.com/Arnab213-max"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=E8D8B5"/></a>
+<a href="https://www.instagram.com/kiyoshi_akito/"><img src="https://img.shields.io/badge/INSTAGRAM-171717?style=for-the-badge&logo=instagram&logoColor=E8D8B5"/></a>
+<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/"><img src="https://img.shields.io/badge/LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=E8D8B5"/></a>
+<a href="https://www.youtube.com/@Baucha_Scrims"><img src="https://img.shields.io/badge/YOUTUBE-171717?style=for-the-badge&logo=youtube&logoColor=E8D8B5"/></a>
+
+<br/><br/>
+
+*“A little different. Always evolving.”*
 
 </div>
 
 ---
 
-## ABOUT ME
+## WHO AM I?
 
-Hey, I'm **Arnab Maharjan** — a BCA student and creative technologist interested in the intersection of design, development and storytelling.
+Hey, I'm **Arnab Maharjan** 👋
 
-I enjoy shaping ideas into clean digital experiences, building responsive web interfaces and documenting the things I learn and experience along the way.
+A BCA student, creative thinker and digital creator exploring the intersection of technology, design and storytelling.
 
 - 🎓 BCA Student — DAV College, Nepal
-- 🎨 UI/UX Design and visual design
-- 💻 Frontend development
-- 🎬 Content creation and storytelling
-- 🌍 Travel and exploration
-- 💪 Fitness and gaming
+- 🎨 UI/UX Designer
+- 💻 Frontend Developer
+- 🎥 Content Creator & Storyteller
+- 🌍 Travel & Exploration
+- 💪 Fitness Enthusiast
+- 🎮 Gaming & Digital Entertainment
 
 ---
 
-## WHAT I DO
+##  WHAT I CREATE
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<h3 align="center">DESIGN</h3>
+<h3 align="center">🎨 DESIGN</h3>
 
-- User interface design
-- User experience
+- User Interface Design
+- User Experience
 - Wireframing
 - Prototyping
-- Visual systems
+- Design Systems
+- Visual Storytelling
+- Creative Concepts
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<h3 align="center">DEVELOP</h3>
+<h3 align="center">💻 DEVELOPMENT</h3>
 
-- HTML and CSS
+- HTML & CSS
 - JavaScript
 - React
 - Bootstrap
 - PHP
-- Responsive interfaces
+- Responsive Websites
+- Interactive Interfaces
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<h3 align="center">CREATE</h3>
+<h3 align="center">🎬 CONTENT CREATION</h3>
 
-- Lifestyle content
-- Personal vlogs
-- Video storytelling
-- Creative documentation
+- Lifestyle & Personal Vlogs
+- Real-Life Experiences
+- Video Editing
+- Storytelling
+- Creative Documentation
+- YouTube Content
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌍 LIFESTYLE</h3>
+
+- Fitness & Gym
+- Gaming
+- Travel & Exploration
 - Photography
+- Personal Growth
+- New Experiences
 
 </td>
 </tr>
@@ -76,41 +103,85 @@ I enjoy shaping ideas into clean digital experiences, building responsive web in
 
 ---
 
-## TOOLKIT
+##  MY CREATIVE TOOLKIT
 
 <div align="center">
 
-**DEVELOPMENT**
+### DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,php,python,c,mysql,mongodb,git,github&theme=dark"/>
 
 <br/><br/>
 
-**DESIGN & PRODUCTIVITY**
+### DESIGN & CREATIVE
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,notion&theme=dark"/>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/VIDEO_EDITING-171717?style=for-the-badge&logo=adobe-premiere-pro&logoColor=C5A77D"/>
+<img src="https://img.shields.io/badge/CONTENT_CREATION-171717?style=for-the-badge&logo=youtube&logoColor=C5A77D"/>
+
 </div>
 
 ---
 
-## BEYOND THE SCREEN
+##  BEHIND THE CAMERA
 
 <div align="center">
 
-| FITNESS | GAMING | EXPLORATION |
-|:---:|:---:|:---:|
-| 💪 Discipline and growth | 🎮 Competition and strategy | 🌍 Travel and new experiences |
+### NOT JUST CREATING CONTENT. DOCUMENTING LIFE.
 
-| CONTENT | PHOTOGRAPHY | CREATIVITY |
-|:---:|:---:|:---:|
-| 🎥 Stories and memories | 📸 Moments and perspectives | ✨ Ideas and experiments |
+Capturing everyday moments, sharing personal experiences and turning ordinary days into stories worth remembering.
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 
+
+🎥
+
+**LIFESTYLE**
+
+Everyday life & experiences
+
+</td>
+<td align="center" width="33%">
+
+### 
+💻
+
+**CREATIVE JOURNEY**
+
+Design, technology & learning
+
+</td>
+<td align="center" width="33%">
+
+### 
+
+🌍
+
+**EXPLORATION**
+
+Travel, gaming & adventures
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<a href="https://www.youtube.com/@Baucha_Scrims">
+<img src="https://img.shields.io/badge/EXPLORE_MY_YOUTUBE-171717?style=for-the-badge&logo=youtube&logoColor=C5A77D"/>
+</a>
 
 </div>
 
 ---
 
-## GITHUB OVERVIEW
+## 05 / GITHUB OVERVIEW
 
 <div align="center">
 
@@ -123,25 +194,65 @@ I enjoy shaping ideas into clean digital experiences, building responsive web in
 
 ---
 
-## LET'S CONNECT
+##  MY PHILOSOPHY
 
 <div align="center">
 
-<a href="mailto:Arnabmaharjan1@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-C5A77D?style=for-the-badge&logo=gmail&logoColor=171717"/></a>
+<table>
+<tr>
+<td align="center" width="33%">
+
+### CREATE
+
+Turn imagination into something real.
+
+</td>
+<td align="center" width="33%">
+
+### EXPLORE
+
+Stay curious. Experience more.
+
+</td>
+<td align="center" width="33%">
+
+### EVOLVE
+
+Learn, improve and keep growing.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+*Life is the project. Creativity is the process.*
+
+</div>
+
+---
+
+##  LET'S CONNECT
+
+<div align="center">
+
+<a href="mailto:Arnabmaharjan1@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL_ME-Contact_Arnab-C5A77D?style=for-the-badge&logo=gmail&logoColor=171717"/>
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/Arnab213-max">GITHUB</a> ·
-<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/">LINKEDIN</a> ·
-<a href="https://www.instagram.com/kiyoshi_akito/">INSTAGRAM</a> ·
+<a href="https://github.com/Arnab213-max">GITHUB</a> •
+<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/">LINKEDIN</a> •
+<a href="https://www.instagram.com/kiyoshi_akito/">INSTAGRAM</a> •
 <a href="https://www.youtube.com/@Baucha_Scrims">YOUTUBE</a>
 
 <br/><br/>
 
-**CREATE · EXPLORE · EVOLVE**
+**LESS LABELS. MORE EXPERIENCES.**
 
-*Less labels. More experiences.*
+*Designed with creativity. Built with curiosity. Documented with passion.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7355,50:292522,100:101014&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7355,50:292522,100:101014&height=120&section=footer" width="100%"/>
 
 </div>
