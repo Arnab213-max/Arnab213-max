@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/arnab-pixel.png" width="100%" alt="Arnab Maharjan - Pixel Art Portfolio"/>
+<img src="./assets/arnab-pixel.png" width="100%" alt="Arnab Maharjan Pixel Art Portfolio"/>
 
 <br/>
 
@@ -12,82 +12,63 @@
 
 <br/><br/>
 
-*"Design with purpose. Develop with passion. Create without limits."*
+*Design with purpose. Develop with passion. Create without limits.*
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## ABOUT ME
 
-Hey, I'm **Arnab Maharjan**.
+Hey, I'm **Arnab Maharjan** — a BCA student and creative technologist interested in the intersection of design, development and storytelling.
 
-A BCA student, UI/UX enthusiast, frontend developer and content creator passionate about technology, creativity and storytelling.
-
-I enjoy building digital experiences, exploring new ideas and documenting my journey along the way.
+I enjoy shaping ideas into clean digital experiences, building responsive web interfaces and documenting the things I learn and experience along the way.
 
 - 🎓 BCA Student — DAV College, Nepal
-- 🎨 UI/UX Design
-- 💻 Frontend Development
-- 🎬 Content Creation & Storytelling
-- 🌍 Travel & Exploration
-- 💪 Fitness & Gaming
+- 🎨 UI/UX Design and visual design
+- 💻 Frontend development
+- 🎬 Content creation and storytelling
+- 🌍 Travel and exploration
+- 💪 Fitness and gaming
 
 ---
 
-## 02 / CREATIVE IDENTITY
+## WHAT I DO
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-<div align="center">
+<h3 align="center">DESIGN</h3>
 
-### DESIGN
-
-🎨
-
-</div>
-
-- UI/UX
-- Visual Design
-- Wireframes
+- User interface design
+- User experience
+- Wireframing
 - Prototyping
-- Design Systems
+- Visual systems
 
 </td>
 <td width="33%" valign="top">
 
-<div align="center">
+<h3 align="center">DEVELOP</h3>
 
-### DEVELOP
-
-💻
-
-</div>
-
-- HTML & CSS
+- HTML and CSS
 - JavaScript
 - React
 - Bootstrap
 - PHP
+- Responsive interfaces
 
 </td>
 <td width="33%" valign="top">
 
-<div align="center">
+<h3 align="center">CREATE</h3>
 
-### CREATE
-
-🎬
-
-</div>
-
-- Lifestyle Vlogs
-- Video Editing
-- Storytelling
+- Lifestyle content
+- Personal vlogs
+- Video storytelling
+- Creative documentation
 - Photography
-- Documentation
 
 </td>
 </tr>
@@ -95,7 +76,7 @@ I enjoy building digital experiences, exploring new ideas and documenting my jou
 
 ---
 
-## 03 / TECH STACK
+## TOOLKIT
 
 <div align="center">
 
@@ -105,7 +86,7 @@ I enjoy building digital experiences, exploring new ideas and documenting my jou
 
 <br/><br/>
 
-**DESIGN & CREATIVE**
+**DESIGN & PRODUCTIVITY**
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,notion&theme=dark"/>
 
@@ -113,76 +94,23 @@ I enjoy building digital experiences, exploring new ideas and documenting my jou
 
 ---
 
-## 04 / BEYOND THE SCREEN
+## BEYOND THE SCREEN
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
+| FITNESS | GAMING | EXPLORATION |
+|:---:|:---:|:---:|
+| 💪 Discipline and growth | 🎮 Competition and strategy | 🌍 Travel and new experiences |
 
-**FITNESS**
-
-💪
-
-Discipline & Growth
-
-</td>
-<td align="center" width="33%">
-
-**GAMING**
-
-🎮
-
-Competition & Strategy
-
-</td>
-<td align="center" width="33%">
-
-**EXPLORATION**
-
-🌍
-
-Travel & Experiences
-
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-
-**CONTENT**
-
-🎥
-
-Stories & Memories
-
-</td>
-<td align="center" width="33%">
-
-**PHOTOGRAPHY**
-
-📸
-
-Moments & Perspectives
-
-</td>
-<td align="center" width="33%">
-
-**CREATIVITY**
-
-✨
-
-Ideas & Experiments
-
-</td>
-</tr>
-</table>
+| CONTENT | PHOTOGRAPHY | CREATIVITY |
+|:---:|:---:|:---:|
+| 🎥 Stories and memories | 📸 Moments and perspectives | ✨ Ideas and experiments |
 
 </div>
 
 ---
 
-## 05 / GITHUB OVERVIEW
+## GITHUB OVERVIEW
 
 <div align="center">
 
@@ -195,19 +123,17 @@ Ideas & Experiments
 
 ---
 
-## 06 / LET'S CONNECT
+## LET'S CONNECT
 
 <div align="center">
 
-<a href="mailto:Arnabmaharjan1@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL%20ME-GET%20IN%20TOUCH-C5A77D?style=for-the-badge&logo=gmail&logoColor=171717"/>
-</a>
+<a href="mailto:Arnabmaharjan1@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-C5A77D?style=for-the-badge&logo=gmail&logoColor=171717"/></a>
 
 <br/><br/>
 
-<a href="https://github.com/Arnab213-max">GITHUB</a> •
-<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/">LINKEDIN</a> •
-<a href="https://www.instagram.com/kiyoshi_akito/">INSTAGRAM</a> •
+<a href="https://github.com/Arnab213-max">GITHUB</a> ·
+<a href="https://www.linkedin.com/in/arnab-maharjan-2328b032a/">LINKEDIN</a> ·
+<a href="https://www.instagram.com/kiyoshi_akito/">INSTAGRAM</a> ·
 <a href="https://www.youtube.com/@Baucha_Scrims">YOUTUBE</a>
 
 <br/><br/>
