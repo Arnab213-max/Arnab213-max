@@ -57,11 +57,17 @@ Hey, I'm **Arnab Maharjan** 👋
 
 </div>
 
+---
+
 ## CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arnab213-max&bg_color=111111&color=E8D8B5&line=C5A77D&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arnab213-max&bg_color=101014&color=E8D8B5&line=C5A77D&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Arnab213-max&theme=dark&background=101014&ring=C5A77D&fire=E8D8B5&currStreakLabel=E8D8B5&hide_border=true" width="100%" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -71,7 +77,9 @@ Hey, I'm **Arnab Maharjan** 👋
 
 ### LET'S CONNECT
 
-[![Email Me](https://img.shields.io/badge/EMAIL%20ME-Contact%20Arnab-E8D8B5?style=for-the-badge&logo=gmail&logoColor=171717)](mailto:Arnabmaharjan1@gmail.com)
+<a href="mailto:Arnabmaharjan1@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL%20ME-Contact%20Arnab-E8D8B5?style=for-the-badge&logo=gmail&logoColor=171717"/>
+</a>
 
 <br/><br/>
 
